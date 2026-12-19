@@ -46,12 +46,12 @@ const int LIMITE_GIRO[4] = {
 
 const float SENS_GZ = SENSIBILIDAD[GIRO_RANGO];
 
-// ---------------------- MUESTREO ---------------------------------
+// Muestreo
 
 const unsigned long PERIODO = 5000;  // 5 ms = 200 Hz
 const byte MUESTRAS_SALIDA = 10;     // salida cada 10 muestras
 
-// ---------------------- VARIABLES --------------------------------
+// Variables
 
 // Lectura del giroscopio
 int16_t lecturaZ = 0;
